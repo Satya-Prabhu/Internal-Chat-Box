@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video call</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="call-style.css">
+</head>
+<body>
+    <!-- Video Call Full-Screen Overlay -->
+    <div class="call-overlay video-overlay">
+        <div class="call-header">
+            <div class="call-contact">John Smith</div>
+            <div class="call-timer">00:00</div>
+        </div>
+        <div class="call-container">
+            <div class="video-placeholder">John Smith<br>(Reciever)</div>
+            <div class="local-video">You<br>(Caller)</div>
+        </div>
+        <div class="call-controls video-controls">
+            <button class="control-btn" title="Mute Mic">
+                <i class="fas fa-microphone"></i>
+            </button>
+            <button class="control-btn" title="Toggle Camera">
+                <i class="fas fa-video"></i>
+            </button>
+            <button class="control-btn" title="Screen Share">
+                <i class="fas fa-desktop"></i>
+            </button>
+            <button class="control-btn end-call-btn" title="End Call">
+                <a href="../index.html"><i class="fas fa-phone-slash"></i></a>
+            </button>
+        </div>
+    </div>
+</body>
+</html>
